@@ -1,6 +1,6 @@
 ### Hi, I'm Mryan2005 🌿
 
-[Website](https://index.mryan2005.top/home) · [Hugging Face](https://huggingface.co/Mryan2005) · [Bilibili](https://space.bilibili.com/372328307) · [Weibo](https://weibo.com/mryan2005) · [Gitee](https://gitee.com/Mryan2005) · [CSDN](https://blog.csdn.net/qq_21739599)
+[Website](https://index.mryan2005.top/home) · [ChatGPT](https://chatgpt.com/u/mryan2005) · [Hugging Face](https://huggingface.co/Mryan2005) · [Bilibili](https://space.bilibili.com/372328307) · [Weibo](https://weibo.com/mryan2005) · [Gitee](https://gitee.com/Mryan2005) · [CSDN](https://blog.csdn.net/qq_21739599)
 
 <p align="left">
   <a href="https://github.com/Mryan2005">
