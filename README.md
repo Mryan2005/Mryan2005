@@ -42,6 +42,7 @@ For more details, visit [my website](https://index.mryan2005.top/home).
 - [novel-manager](https://github.com/Mryan2005/novel-manager) — Manage novels locally, without uploading your files.
 - [Where have I been in my life?](https://github.com/Mryan2005/Where-have-I-been-in-my-life) — A personal travel log.
 - [Movie Recommendation System](https://github.com/Mryan2005/Movie-Recommendation-System)
+- [NAO Voice-Controlled Robot](https://github.com/RobotCourseGroup/NAO-Voice-Controlled-Robot) — A voice-controlled NAO robot with autonomous walking, obstacle detection, and object recognition.
 
 More: [Cantonese Language Dictionary](https://github.com/CantoneseLanguageDictionary) · [IsaacSimPlusROS2](https://github.com/IsaacSimPlusROS2)
 
