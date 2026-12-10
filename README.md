@@ -14,10 +14,11 @@
 
 ### Language preferences
 
-- Cantonese (native)
+- Cantonese (native, shifting toward Hong Kong Cantonese)
 - Mandarin (native)
 - English (basic communication)
 - Japanese (very limited, but slightly better than my Shanghainese)
+- Shanghainese (I only know "上海矮呜", "侬好" (which I pronounce with Cantonese sounds), "勿想", "册那", "册佬", "西哈一则", and "那伊泽塔". That's it.)
 
 ### About me
 
