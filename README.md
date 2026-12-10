@@ -34,6 +34,8 @@ His name is Mryan2005. Asked to introduce himself, however, he would probably sk
 
 For more details, visit [my website](https://index.mryan2005.top/home).
 
+**Language preferences:** Cantonese (native) · Mandarin (native) · English (basic communication)
+
 **Working with:** C · C++ · Python · Java · Bash · Linux
 
 ### Projects
