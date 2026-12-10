@@ -36,7 +36,7 @@ His future remains uncertain: research, software engineering, product design, an
 
 His name is Mryan2005. Asked to introduce himself, however, he would probably skip all this and simply say:
 
-> “Ciallo～(∠・ω< )⌒☆! I'm Mryan2005.”
+> "Ciallo～(∠・ω< )⌒☆! I'm Mryan2005."
 
 For more details, visit [my website](https://index.mryan2005.top/home).
 
