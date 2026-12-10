@@ -12,7 +12,7 @@
   </a>
 </p>
 
-### Languages:
+### Languages
 
 - Cantonese (native, shifting toward Hong Kong Cantonese)
 - Mandarin (native)
