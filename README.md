@@ -12,6 +12,12 @@
   </a>
 </p>
 
+### Language preferences
+
+- Cantonese (native)
+- Mandarin (native)
+- English (basic communication)
+
 ### About me
 
 There was once a person who had been fascinated by unfamiliar things since childhood. While others were content to learn how to use something, he wanted to know how it worked. How much this curiosity has benefited him remains uncertain; it has certainly kept him from settling for being merely a user.
@@ -33,8 +39,6 @@ His name is Mryan2005. Asked to introduce himself, however, he would probably sk
 > “Ciallo～(∠・ω< )⌒☆! I'm Mryan2005.”
 
 For more details, visit [my website](https://index.mryan2005.top/home).
-
-**Language preferences:** Cantonese (native) · Mandarin (native) · English (basic communication)
 
 **Working with:** C · C++ · Python · Java · Bash · Linux
 
