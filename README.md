@@ -17,7 +17,7 @@
 - Cantonese (native)
 - Mandarin (native)
 - English (basic communication)
-- Japanese (very limited, even less than my Shanghainese)
+- Japanese (very limited, but slightly better than my Shanghainese)
 
 ### About me
 
