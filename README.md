@@ -52,6 +52,7 @@ For more details, visit [my website](https://index.mryan2005.top/home).
 - [Movie Recommendation System](https://github.com/Mryan2005/Movie-Recommendation-System)
 - [NAO Voice-Controlled Robot](https://github.com/RobotCourseGroup/NAO-Voice-Controlled-Robot) — A voice-controlled NAO robot with autonomous walking, obstacle detection, and object recognition.
 - [McDonald's-Style Takeout Ordering System](https://github.com/Mryan2005/Mryan2005-Similar-to-McDonald-s-s-takeout-ordering-system-public) — A takeout ordering system with an Android app, web interfaces for customers and merchants, and a Spring Boot backend.
+- [ArmSort](https://github.com/RobotLessonGroup/ArmSort) — A ROS 2 warehouse sorting system that coordinates multiple robotic arms and uses YOLO to identify items and verify placements.
 
 More: [Cantonese Language Dictionary](https://github.com/CantoneseLanguageDictionary) · [IsaacSimPlusROS2](https://github.com/IsaacSimPlusROS2)
 
