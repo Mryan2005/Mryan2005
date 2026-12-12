@@ -46,7 +46,7 @@ For more details, visit [my website](https://index.mryan2005.top/home).
 
 ### Projects
 
-- [SSPUBot](https://github.com/Mryan2005/SSPU-Bot)
+- [SSPUBot](https://github.com/YohooSoft/SSPUBot-Public) — A bot that collects announcements and event listings from Shanghai Polytechnic University.
 - [novel-manager](https://github.com/Mryan2005/novel-manager) — Manage novels locally, without uploading your files.
 - [Where have I been in my life?](https://github.com/Mryan2005/Where-have-I-been-in-my-life) — A personal travel log.
 - [Movie Recommendation System](https://github.com/Mryan2005/Movie-Recommendation-System)
