@@ -49,7 +49,7 @@ For more details, visit [my website](https://index.mryan2005.top/home).
 - [SSPUBot](https://github.com/YohooSoft/SSPUBot-Public) — A bot that collects announcements and event listings from Shanghai Polytechnic University.
 - [novel-manager](https://github.com/Mryan2005/novel-manager) — Manage novels locally, without uploading your files.
 - [Where have I been in my life?](https://github.com/Mryan2005/Where-have-I-been-in-my-life) — A personal travel log.
-- [Movie Recommendation System](https://github.com/Mryan2005/Movie-Recommendation-System)
+- [Movie Recommendation System](https://github.com/Mryan2005/Movie-Recommendation-System-public)
 - [NAO Voice-Controlled Robot](https://github.com/RobotCourseGroup/NAO-Voice-Controlled-Robot) — A voice-controlled NAO robot with autonomous walking, obstacle detection, and object recognition.
 - [McDonald's-Style Takeout Ordering System](https://github.com/Mryan2005/Mryan2005-Similar-to-McDonald-s-s-takeout-ordering-system-public) — A takeout ordering system with an Android app, web interfaces for customers and merchants, and a Spring Boot backend.
 - [ArmSort](https://github.com/RobotLessonGroup/ArmSort) — A ROS 2 warehouse sorting system that coordinates multiple robotic arms and uses YOLO to identify items and verify placements.
